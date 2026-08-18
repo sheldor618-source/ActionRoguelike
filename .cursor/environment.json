@@ -1,0 +1,5 @@
+{
+  "name": "ActionRoguelike (Unreal Engine 5.6)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh"
+}
